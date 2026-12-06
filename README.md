@@ -4,8 +4,10 @@
 
 ### About me
 - 🌎 Based in Córdoba, Argentina
-- 💼 Full Stack Developer building products end to end: web, mobile and backend, TypeScript all the way
-- ⚙️ Day to day: event-driven microservices with **NestJS**, **MongoDB** and **Google Cloud** (Pub/Sub)
+- 💼 Currently working at **[Viajaya](https://viajaya.app)** and **[Wayla](https://wayla.net)**
+- 👨🏻‍💻 Full Stack Developer building products end to end: web, mobile and backend
+- ⚙️ Day to day: event-driven microservices with **NestJS** and **Google Cloud** (Pub/Sub), on **MongoDB** and **PostgreSQL**
+- 🦀 Also writing **Go**, **Rust**, **Kotlin** and **Swift**
 - 📱 Shipping mobile apps with **React Native** and **Expo**
 - 🎨 Building design systems and dashboards with **React**, **Next.js** and **Tailwind**
 - 🤖 Exploring AI agents and **MCP** servers
@@ -20,13 +22,21 @@
 
 ## 🛠️ Tech I use
 
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,go,rust,kotlin,swift,python" alt="TypeScript, JavaScript, Go, Rust, Kotlin, Swift, Python">
+
 **Frontend & mobile**
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,redux,html,css" alt="TypeScript, JavaScript, React, Next.js, Vite, Tailwind, Redux, HTML, CSS">
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,html,css" alt="React, Next.js, Vite, Tailwind, Redux, HTML, CSS">
 
 **Backend & cloud**
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,mongodb,python,fastapi,gcp,docker" alt="Node.js, NestJS, MongoDB, Python, FastAPI, Google Cloud, Docker">
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,fastapi,gcp,docker" alt="Node.js, NestJS, FastAPI, Google Cloud, Docker">
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="MongoDB, PostgreSQL">
 
 **Tools**
 
