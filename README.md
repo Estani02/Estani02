@@ -18,7 +18,7 @@
 &nbsp; &nbsp;
 <a href="mailto:estaniolmedo@gmail.com"><img src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" width="35px" alt="Email"></a>
 &nbsp; &nbsp;
-<a href="https://estaniolmedo.vercel.app/" target="_blank"><img title="Portfolio" src="https://cdn-icons-png.flaticon.com/512/186/186373.png" width="35px" alt="Portfolio"></a>
+<a href="https://estaniolmedo.com/" target="_blank"><img title="Portfolio" src="https://cdn-icons-png.flaticon.com/512/186/186373.png" width="35px" alt="Portfolio"></a>
 
 ## 🛠️ Tech I use
 
